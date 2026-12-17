@@ -1,5 +1,3 @@
-"""Запуск ячеек embeddings.ipynb из терминала без Jupyter."""
-
 import json
 import os
 from pathlib import Path

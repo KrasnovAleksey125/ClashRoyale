@@ -4,5 +4,4 @@ pandas
 matplotlib
 scikit-learn
 pykeen==1.11.1
-# Для интерактивного запуска ноутбука
 ipykernel
